@@ -5,6 +5,9 @@ nav:
   prev:
     title: "Podman to Native Systemd Migration"
     slug: 2026-08-21-podman-native-systemd-migration
+  next:
+    title: "Two Env Files and a Restart (or: The Provider Key That Skips the Rebuild)"
+    slug: 2026-11-14-the-provider-key-that-skips-the-rebuild
 ---
 
 # Provider-Native Discovery + Providers.json
