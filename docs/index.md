@@ -23,7 +23,7 @@ hide:
       <span class="cb-card__date">2026-11-14</span>
     </div>
     <div class="cb-card">
-      <a href="2026-11-14-cloudflare-ai-gateway-migration-followup/">Cloudflare AI Gateway Migration Follow-up — Cutover Complete</a>
+      <a href="2026-11-14-cloudflare-ai-gateway-migration-followup/">Cloudflare AI Gateway Migration Follow-up - Cutover Complete</a>
       <span class="cb-card__date">2026-11-14</span>
     </div>
     <div class="cb-card">
@@ -81,7 +81,7 @@ hide:
       <ul class="cb-series__parts">
         <li><a href="2026-11-11-setting-up-cloudflare-ai-gateway-poc-and-validation/">Setting Up Cloudflare AI Gateway PoC and Validation (or: The Gateway That Lived)</a></li>
         <li><a href="2026-11-13-cloudflare-ai-gateway-migration-canary-and-config/">Cloudflare AI Gateway Migration Follow-Up (or: The Follow-Up That Actually Checked Its Work)</a></li>
-        <li><a href="2026-11-14-cloudflare-ai-gateway-migration-followup/">Cloudflare AI Gateway Migration Follow-up — Cutover Complete</a></li>
+        <li><a href="2026-11-14-cloudflare-ai-gateway-migration-followup/">Cloudflare AI Gateway Migration Follow-up - Cutover Complete</a></li>
       </ul>
     </details>
     <details class="cb-series__item">

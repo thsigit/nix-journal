@@ -5,6 +5,9 @@ nav:
   prev:
     title: "Setting Up Cloudflare AI Gateway PoC and Validation (or: The Gateway That Lived)"
     slug: 2026-11-11-setting-up-cloudflare-ai-gateway-poc-and-validation
+  next:
+    title: "Cloudflare AI Gateway Migration Follow-up - Cutover Complete"
+    slug: 2026-11-14-cloudflare-ai-gateway-migration-followup
 ---
 
 # Cloudflare AI Gateway Migration Follow-Up (or: The Follow-Up That Actually Checked Its Work)
@@ -57,12 +60,12 @@ Using an `AI Gateway - Read/Edit` token, the update API (`PUT /accounts/{account
 
 Applied settings (read-back confirmed):
 
-| Setting | Value |
-|---|---|
-| `cache_ttl` | 86400 (24h) |
-| `rate_limiting_limit` / `interval` / `technique` | 60 / 60s / sliding (60 req/min gateway-wide) |
-| `retry_max_attempts` / `retry_backoff` / `retry_delay` | 2 / exponential / 1000ms |
-| `spend_limits` | enabled; one rule: provider `workers-ai`, `limit=0.01`, `limitType=cost`, `window=2592000` (30d) |
+| Setting                                                | Value                                                                                            |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `cache_ttl`                                            | 86400 (24h)                                                                                      |
+| `rate_limiting_limit` / `interval` / `technique`       | 60 / 60s / sliding (60 req/min gateway-wide)                                                     |
+| `retry_max_attempts` / `retry_backoff` / `retry_delay` | 2 / exponential / 1000ms                                                                         |
+| `spend_limits`                                         | enabled; one rule: provider `workers-ai`, `limit=0.01`, `limitType=cost`, `window=2592000` (30d) |
 
 Per-provider spend caps for `nvidia` and `aionlabs` were rejected by the API ("Unknown provider in spend_limits rule"). Root cause: the gateway is `byok_only=true`, so BYOK custom providers incur no Cloudflare cost and have no spend dimension to cap. Only `workers-ai` (postpaid, Cloudflare-billed) is spend-limitable. The global 60/min rate limit still bounds the custom providers.
 
