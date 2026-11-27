@@ -5,6 +5,9 @@ nav:
   prev:
     title: "Cloudflare AI Gateway Migration Follow-Up (or: The Follow-Up That Actually Checked Its Work)"
     slug: 2026-11-13-cloudflare-ai-gateway-migration-canary-and-config
+  next:
+    title: "The Catalog That Refused to Shrink (or: AionLabs, 84 Deprecated Stubs, and a grep That Lied)"
+    slug: 2026-11-27-the-catalog-that-refused-to-shrink
 ---
 
 # Cloudflare AI Gateway Migration Follow-up - Cutover Complete
