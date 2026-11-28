@@ -5,6 +5,9 @@ nav:
   prev:
     title: "Kaggle Ephemeral LLM: Datasets, Wheel Caching, and a Tunnel (or: Making the Free Fallback Less Painful)"
     slug: 2026-11-09-kaggle-ephemeral-llm-datasets-wheel-and-tunnel
+  next:
+    title: "Remote Start, Remote Stop, and an Operator Flow (or: The Session That Would Not Stay Dead)"
+    slug: 2026-11-28-the-session-that-would-not-stay-dead
 ---
 
 # A Proxy That Remembers What Kaggle Forgets (or: Making an Ephemeral Endpoint Look Fixed)

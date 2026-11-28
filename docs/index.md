@@ -19,6 +19,10 @@ hide:
   <h2>Latest Highlights</h2>
   <div class="cb-featured__grid">
     <div class="cb-card">
+      <a href="2026-11-28-the-session-that-would-not-stay-dead/">Remote Start, Remote Stop, and an Operator Flow (or: The Session That Would Not Stay Dead)</a>
+      <span class="cb-card__date">2026-11-28</span>
+    </div>
+    <div class="cb-card">
       <a href="2026-11-27-the-catalog-that-refused-to-shrink/">The Catalog That Refused to Shrink (or: AionLabs, 84 Deprecated Stubs, and a grep That Lied)</a>
       <span class="cb-card__date">2026-11-27</span>
     </div>
@@ -30,26 +34,33 @@ hide:
       <a href="2026-11-14-the-provider-key-that-skips-the-rebuild/">Two Env Files and a Restart (or: The Provider Key That Skips the Rebuild)</a>
       <span class="cb-card__date">2026-11-14</span>
     </div>
-    <div class="cb-card">
-      <a href="2026-11-14-cloudflare-ai-gateway-migration-followup/">Cloudflare AI Gateway Migration Follow-up - Cutover Complete</a>
-      <span class="cb-card__date">2026-11-14</span>
-    </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-11-14-cloudflare-ai-gateway-migration-followup/">Cloudflare AI Gateway Migration Follow-up - Cutover Complete</a></li>
     <li><a href="2026-11-13-cloudflare-ai-gateway-migration-canary-and-config/">Cloudflare AI Gateway Migration Follow-Up (or: The Follow-Up That Actually Checked Its Work)</a></li>
     <li><a href="2026-11-11-setting-up-cloudflare-ai-gateway-poc-and-validation/">Setting Up Cloudflare AI Gateway PoC and Validation (or: The Gateway That Lived)</a></li>
     <li><a href="2026-11-10-a-proxy-that-remembers-what-kaggle-forgets/">A Proxy That Remembers What Kaggle Forgets (or: Making an Ephemeral Endpoint Look Fixed)</a></li>
     <li><a href="2026-11-09-from-nine-projects-down-to-the-one-gws-actually-uses/">The GCP Project Purge (or: From Nine Projects Down to the One GWS Actually Uses)</a></li>
     <li><a href="2026-11-09-kaggle-ephemeral-llm-datasets-wheel-and-tunnel/">Kaggle Ephemeral LLM: Datasets, Wheel Caching, and a Tunnel (or: Making the Free Fallback Less Painful)</a></li>
-    <li><a href="2026-11-08-three-things-the-docs-swore-were-true/">The Add Model Button (or: Three Things the Docs Swore Were True)</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
   <h2>Series Archive</h2>
   <div class="cb-series__list">
+    <details class="cb-series__item">
+      <summary class="cb-series__summary">
+        <span class="cb-series__name">Kaggle Ephemeral LLM</span>
+        <span class="cb-series__count">3 parts</span>
+      </summary>
+      <ul class="cb-series__parts">
+        <li><a href="2026-11-09-kaggle-ephemeral-llm-datasets-wheel-and-tunnel/">Kaggle Ephemeral LLM: Datasets, Wheel Caching, and a Tunnel (or: Making the Free Fallback Less Painful)</a></li>
+        <li><a href="2026-11-10-a-proxy-that-remembers-what-kaggle-forgets/">A Proxy That Remembers What Kaggle Forgets (or: Making an Ephemeral Endpoint Look Fixed)</a></li>
+        <li><a href="2026-11-28-the-session-that-would-not-stay-dead/">Remote Start, Remote Stop, and an Operator Flow (or: The Session That Would Not Stay Dead)</a></li>
+      </ul>
+    </details>
     <details class="cb-series__item">
       <summary class="cb-series__summary">
         <span class="cb-series__name">Cloudflare AI Gateway</span>
@@ -83,16 +94,6 @@ hide:
         <li><a href="2026-08-21-podman-native-systemd-migration/">Podman to Native Systemd Migration</a></li>
         <li><a href="2026-08-21-provider-native-discovery-providers-json/">Provider-Native Discovery + Providers.json</a></li>
         <li><a href="2026-11-14-the-provider-key-that-skips-the-rebuild/">Two Env Files and a Restart (or: The Provider Key That Skips the Rebuild)</a></li>
-      </ul>
-    </details>
-    <details class="cb-series__item">
-      <summary class="cb-series__summary">
-        <span class="cb-series__name">Kaggle Ephemeral LLM</span>
-        <span class="cb-series__count">2 parts</span>
-      </summary>
-      <ul class="cb-series__parts">
-        <li><a href="2026-11-09-kaggle-ephemeral-llm-datasets-wheel-and-tunnel/">Kaggle Ephemeral LLM: Datasets, Wheel Caching, and a Tunnel (or: Making the Free Fallback Less Painful)</a></li>
-        <li><a href="2026-11-10-a-proxy-that-remembers-what-kaggle-forgets/">A Proxy That Remembers What Kaggle Forgets (or: Making an Ephemeral Endpoint Look Fixed)</a></li>
       </ul>
     </details>
     <details class="cb-series__item">
