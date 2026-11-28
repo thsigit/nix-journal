@@ -5,6 +5,9 @@ nav:
   prev:
     title: "A Proxy That Remembers What Kaggle Forgets (or: Making an Ephemeral Endpoint Look Fixed)"
     slug: 2026-11-10-a-proxy-that-remembers-what-kaggle-forgets
+  next:
+    title: "The Prompt That Ate the Context Window (or: Why Curl Worked and the Agent Did Not)"
+    slug: 2026-11-28-the-prompt-that-ate-the-context-window
 ---
 
 # Remote Start, Remote Stop, and an Operator Flow (or: The Session That Would Not Stay Dead)
