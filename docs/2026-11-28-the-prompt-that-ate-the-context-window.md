@@ -5,6 +5,9 @@ nav:
   prev:
     title: "Remote Start, Remote Stop, and an Operator Flow (or: The Session That Would Not Stay Dead)"
     slug: 2026-11-28-the-session-that-would-not-stay-dead
+  next:
+    title: "The Model That Answers but Does Not Obey (or: Pinned Wheels, Two-Hour Queues, and a 7B That Will Not Call a Tool)"
+    slug: 2026-11-29-the-model-that-answers-but-does-not-obey
 ---
 
 # The Prompt That Ate the Context Window (or: Why Curl Worked and the Agent Did Not)
